@@ -72,7 +72,7 @@ server.get('/api/bookings', async (c) => {
   return c.json({ data })
 })
 
-// Ajukan peminjaman ruangan baru
+// peminjaman ruangan baru
 const createBookingSchema = z.object({
   roomId: z.number().int().positive(),
   namaPeminjam: z.string().min(1),
