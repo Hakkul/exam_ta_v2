@@ -1,4 +1,4 @@
-import { AnyD1Database, drizzle } from "drizzle-orm/d1"
+import { drizzle } from "drizzle-orm/d1"
 import * as schema from './schema'
 
 export function getDb(d1: D1Database) {

@@ -18,7 +18,7 @@ export const booking = sqliteTable('booking', {
     namaPeminjam: text('nama_peminjam').notNull(),
     identitasPeminjam: text('identitas_peminjamn').notNull(),
     keperluan: text('keperluan').notNull(),
-    tanggal_booking: text('tanggal_booking').notNull(),
+    tanggalBooking: text('tanggalBooking').notNull(),
     jamMulai: text('jam_mulai').notNull(),
     jamSelesai: text('jam_selesai').notNull(),
     status: text('status').notNull().default('pending'),
