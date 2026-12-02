@@ -8,6 +8,13 @@
       "when": 1796198859242,
       "tag": "0000_medical_romulus",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796218952770,
+      "tag": "0001_abnormal_yellowjacket",
+      "breakpoints": true
     }
   ]
 }
